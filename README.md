@@ -4,9 +4,8 @@
 
 I work on **LLM evaluation**: evaluation harnesses with statistical uncertainty, golden datasets
 with documented rubrics, and pipelines whose accuracy is measured rather than assumed. Previously,
-I spent four years shipping production models at a Fortune 100 insurer, followed by a short ML
-research contract in document AI over the summer, which has ended. I'm now looking for
-statistical modeling work in insurance.
+I spent four years shipping production models at Prudential, followed by an ML research contract
+in document AI.
 
 ## Where to look
 
